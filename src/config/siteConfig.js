@@ -5,8 +5,8 @@ export const siteConfig = {
   tagline: "Your Peaceful Escape by the Coast",
   address: "Cherai Beach–Munambam Road, Cherai, Kerala, India",
   postalCode: "683515",
-  whatsappNumber: "+91 90482 89798", // Publicly surfaced listing number; owner must confirm.
-  phoneNumber: "+91 90482 89798",    // Confirm this is the correct call number.
+  whatsappNumber: "+91 8891809379", // Publicly surfaced listing number; owner must confirm.
+  phoneNumber: "+91 8891809379",    // Confirm this is the correct call number.
   email: "",                      // Add only an owner-confirmed email.
   googleMapsSearch: "https://www.google.com/maps/search/?api=1&query=Dove+Cottage+Cherai+Beach+Kerala",
   socialLinks: { instagram: "", facebook: "" },
